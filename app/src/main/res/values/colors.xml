@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="cor_fundo">#F5F5F5</color>
+    <color name="cor_titulo">#222222</color>
+    <color name="cor_placar">#4CAF50</color>
+    <color name="cor_caixa">#FFFFFF</color>
+    <color name="cor_borda">#CCCCCC</color>
+
+</resources>
